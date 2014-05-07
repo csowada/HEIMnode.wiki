@@ -1,6 +1,6 @@
 # HEIMnode Modul mit Raspberry Pi flashen
 Wir benötigen avrdude mit einem Patch für Pin 11 GPIO am Raspberry Pi.
-Das können wir hier laden [https://github.com/deanmao/avrdude-rpi](https://github.com/deanmao/avrdude-rpi).
+Das können wir hier laden [https://github.com/deanmao/avrdude-rpi](https://github.com/deanmao/avrdude-rpi). Damit können wir das Modul resetten und das Modul via Bootloader flashen.
 
 Einfach nach der Readme einrichten und dann folgende Zeile zum flashen verwenden.
 
