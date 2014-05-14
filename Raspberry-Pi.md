@@ -7,3 +7,6 @@ Einfach nach der Readme einrichten und dann folgende Zeile zum flashen verwenden
 `avrdude -pm168 -carduino -P/dev/ttyAMA0 -b38400 -Uflash:w:HEIMnode-receiver.hex:a -Ueeprom:w:HEIMnode-receiver.eep:a`
 
 Unbedingt daran denken, openhab o.Ä. zu beenden, da sonst die Serielle Schnittstelle geblockt ist.
+
+# Virtuellen Serialport via Arduino
+`sudo socat -d -d PTY,raw,link=/dev/ttyVA00 TCP:192.168.178.11:23`
