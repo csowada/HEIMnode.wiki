@@ -58,6 +58,19 @@ chown -cR openhab:openhab /opt/openhab-1.5.1/
 ### Javahidapi Fix
 Unter Arch Linux hat ein normaler Benutzer kein Zugriff auf USB Geräte. Hierzu muss dann eine neue udev Regel hinzufügen.
 
+Also neue Regel unter _/etc/udev/rules.de/10-local.rules_ anlegen und folgendes Eintragen. Damit erhält die Gruppe _openhab_ Zugriff auf alle USB Devices. Nicht schön, aber funktioniert.
+```
+SUBSYSTEM=="usb", GROUP="openhab", MODE="0660"
+```
+
+Gleichzeitig kann man natürlich auf die USB-Seria-Adapter fest binden. Hier ein Beispiel.
+
+```
+SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="FTHEAOSN", SYMLINK+="ttyUSB_CA"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", ATTRS{serial}=="AH010M31", SYMLINK+="ttyUSB_HN"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="2341", ATTRS{idProduct}=="003b", ATTRS{serial}=="649363339363512020B1", SYMLINK+="ttyUSB_EB"
+```
+
 ### RXTX Serial /var/lock Fix
 Da RXTX leider Probleme mit dem _/var/lock_ Verzeichnis hat, muss dies bei jedem Start von Arch Linux gesetzt werden. Das Verzeichnis _var/lock_ wir bei jedem Start neu gesetzt.
 
