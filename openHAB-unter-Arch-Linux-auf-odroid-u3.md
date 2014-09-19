@@ -6,7 +6,7 @@ Hierzu einfach die Anleitung von Arch Linux ARM befolgen. Leider wird hier ein L
 http://archlinuxarm.org/platforms/armv7/samsung/odroid-u3
 
 ## Arch Linux einrichten
-Erstmal Hostnamen und Sprache einstellen.
+Erstmal Hostnamen und Sprache einstellen. [Hier](https://wiki.archlinux.de/title/Arch_Linux_auf_Deutsch_stellen) gibt es mehr Infomationen dazu.
 ```Shell
 echo openhab > /etc/hostname
 echo LANG=de_DE.UTF-8 > /etc/locale.conf
