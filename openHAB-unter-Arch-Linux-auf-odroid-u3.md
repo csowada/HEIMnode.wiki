@@ -5,6 +5,24 @@ Hierzu einfach die Anleitung von Arch Linux ARM befolgen. Leider wird hier ein L
 
 http://archlinuxarm.org/platforms/armv7/samsung/odroid-u3
 
+## sshd keys generieren
+Bei mir wurden nur leere keys angelegt und sshd startete deshalb nicht. Dazu nehmen wir ``key-gen``.
+
+## eth0 startet nicht
+Wollte auch nicht, per systemd installieren.
+
+## MAC Adresse ändert sich immer
+Das ausführen
+```
+ifconfig eth0 down
+rmmod smsc95xx
+rm /etc/smsc95xx_mac_addr
+modprobe smsc95xx
+rmmod smsc95xx
+modprobe smsc95xx
+reboot
+```
+
 ## Arch Linux einrichten
 Erstmal Hostnamen und Sprache einstellen. [Hier](https://wiki.archlinux.de/title/Arch_Linux_auf_Deutsch_stellen) gibt es mehr Infomationen dazu.
 ```Shell
