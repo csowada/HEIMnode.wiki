@@ -112,3 +112,6 @@ d /var/lock/lockdev 0775 root lock - -
 - Java Pfad anpassen
 
 ## Service Benutzer anlegen
+
+## SSH-Authentifizierung mit Schlüsselpaaren
+https://wiki.archlinux.de/title/SSH-Authentifizierung_mit_Schl%C3%BCsselpaaren
