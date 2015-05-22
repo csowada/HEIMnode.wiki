@@ -67,7 +67,7 @@ Damit läuft openHAB erst mal.
 # Weiteres
 
 ## Symlink für für udev lib anlegen
-Einfach einen Symlink von ``/usr/lib/udev.so.1`` nach ``/usr/lib/udev.so.0`` anlegen, dann klappt es auch mit dem Bundle ``org.openhab.io.transport.hid_1.5.0.xxxxxxxxx.jar``.
+Einfach einen Symlink von ``/usr/lib/libudev.so.1`` nach ``/usr/lib/libudev.so.0`` anlegen, dann klappt es auch mit dem Bundle ``org.openhab.io.transport.hid_1.5.0.xxxxxxxxx.jar``.
 
 ```
 useradd -m -G daemon -s /usr/bin/nologin openhab
